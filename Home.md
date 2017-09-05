@@ -19,7 +19,9 @@ Si no funciona, vuelva a repetir el procedimiento pero mantenga presionado las t
 Una  vez nos muestra una pantalla negra con letras blancas para poder ingresar comandos, digitamos las siguientes lineas:
 
 mount -uw (enter)
+
 rm/var/db/.applesetupdone (enter)
+
 shutdown -h now (enter)
 
 
